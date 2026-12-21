@@ -61,6 +61,9 @@ final class ContainerPatcher
 		return $this->replace($names, $factory);
 	}
 
+	/**
+	 * @param class-string $type
+	 */
 	public function typeInstance(string $type, object $service): self
 	{
 		$names = $this->container->findByType($type);
